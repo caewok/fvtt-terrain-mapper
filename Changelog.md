@@ -1,3 +1,6 @@
+## 14.0.5
+Update libGeometry to v0.7.6.
+
 ## 14.0.4
 Fix tile configuration.
 
